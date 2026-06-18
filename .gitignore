@@ -1,0 +1,122 @@
+# ==========================================
+# Build Output
+# ==========================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ==========================================
+# IDE — IntelliJ IDEA
+# ==========================================
+# Commit only the files needed for basic project structure recognition.
+# Exclude user-specific and generated IDE files.
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+# ==========================================
+# IDE — Eclipse
+# ==========================================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ==========================================
+# IDE — NetBeans
+# ==========================================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ==========================================
+# IDE — VS Code
+# ==========================================
+.vscode/
+
+# ==========================================
+# OS — macOS
+# ==========================================
+.DS_Store
+**/.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ==========================================
+# OS — Windows
+# ==========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# Logs & Temp Files
+# ==========================================
+*.log
+logs/
+*.tmp
+*.temp
+
+# ==========================================
+# Compiled Java Output
+# Already excluded via target/, but listed here
+# as a safety net in case any artifact ends up
+# outside of a target/ directory.
+# ==========================================
+*.class
+*.jar
+*.war
+*.ear
+
+# ==========================================
+# Application Server — Do NOT commit the server itself
+# (link to download in README instead)
+# ==========================================
+glassfish*/
+payara*/
+wildfly*/
+
+# ==========================================
+# PDF Reports — kept locally, not needed on GitHub
+# (screenshots are in docs/screenshots/ instead)
+# ==========================================
+pdfs/
+
+# ==========================================
+# Raw / temporary screenshot extractions
+# (only keep the meaningfully named files in docs/screenshots/)
+# ==========================================
+docs/screenshots/test_report_p*.png
+docs/screenshots/tech_report_p*.png
+docs/screenshots/task234_p*.png
+
+# ==========================================
+# Environment & Secrets (safety net)
+# ==========================================
+*.env
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
